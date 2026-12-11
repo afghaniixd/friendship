@@ -60,7 +60,7 @@ button { cursor: pointer; }
 .deur.rechts::before { left: 10px; }
 .deur svg { position: absolute; top: 5vh; width: auto; height: min(40vh, 48vw); max-width: none; aspect-ratio: 200 / 220; }
 .deur.rechts svg { left: 0; }
-.op-slot .deur svg { display: none; }
+.op-slot .deur svg, .op-slot #museum { display: none; }
 .deur.links svg { right: 0; transform: scaleX(-1); }
 .open .deur.links { transform: rotateY(-108deg); }
 .open .deur.rechts { transform: rotateY(108deg); }

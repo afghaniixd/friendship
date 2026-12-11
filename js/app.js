@@ -374,7 +374,7 @@
   function toonVraag() {
     const s = M.slot;
     document.title = s.tabTitel;
-    deuren.classList.add("op-slot");
+    document.body.classList.add("op-slot");
     let hint = 0;
     balie.innerHTML = `
       <form class="vraag cadeau" autocomplete="off">
@@ -416,7 +416,7 @@
   }
 
   function toonKaartje(focus) {
-    deuren.classList.remove("op-slot");
+    document.body.classList.remove("op-slot");
     const k = M.kaartje;
     balie.innerHTML = `
       <div class="kaartje">
