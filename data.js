@@ -62,7 +62,7 @@ window.MUSEUM = {
 
   entree: {
     tekst:
-      "Zeven zalen over twee meisjes die negen waren, of misschien tien en nooit meer uitgepraat raakten. Aanraken mag. Huilen ook, maar denk aan je mascara.",
+      "Zeven zalen over twee meisjes die negen waren, of misschien tien en nooit meer uitgepraat raakten. In zaal 7 staat je gedicht klaar.",
     topstuk: {
       foto: "images/entree/topstuk.webp",
       titel: "Saida & Zaynab",
@@ -83,7 +83,7 @@ window.MUSEUM = {
       {
         foto: "images/zaal1/begin.webp", // placeholder: zet hier jullie oudste foto samen
         titel: "Het allereerste begin",
-        jaar: "± 2011",
+        jaar: "2010",
         regel: "Materiaal: twee meisjes, dromen die niemand kon zien",
         alt: "Saida en Zaynab toen ze negen of tien jaar oud waren",
         vorm: "liggend",
@@ -130,7 +130,7 @@ window.MUSEUM = {
         fotos: [],
       },
       {
-        jaar: "± 2011", // CHECK
+        jaar: "2010",
         titel: "De ontmoeting",
         tekst: "We waren negen. Of tien. De historici zijn er nog steeds niet uit, de vriendschap wel.",
         fotos: [],
@@ -407,7 +407,7 @@ window.MUSEUM = {
     redenen: [
       { titel: "Je komt van ver", tekst: "Van Oeliatoe naar waar je nu staat. Dat is geen reis, dat is een prestatie." },
       { titel: "Je bouwt", tekst: "Software engineer bij Sogeti. Jij maakt dingen die gisteren nog niet bestonden." },
-      { titel: "Je blijft leren", tekst: "Een master naast je werk. Ik word al moe als ik het opschrijf." },
+      { titel: "Je blijft leren", tekst: "Een master naast je werk." },
       { titel: "Je durft te dromen", tekst: "En erom te vragen. Kijk eens hoeveel er al is uitgekomen." },
       { titel: "Je blijft jezelf", tekst: "Krullen los, make-up perfect en altijd helemaal Saida." },
       { titel: "Je bent mijn zusje", tekst: "Niet van bloed maar van hart. Daar ben ik het allertrotst op." },
@@ -456,14 +456,14 @@ window.MUSEUM = {
         "en soms is het stiekem eng: zo snel werden dromen echt.",
       ],
       [
-        "En die blauwe vlinder, jij weet waar hij voor staat,",
+        "En die blauwe vlinder, jij weet waar zij voor staat,",
         "voor groeien, voor vliegen, hoe ver je ook gaat.",
-        "Zijn blauw is geen verf maar licht dat hij vindt,",
+        "Haar blauw is geen verf maar licht dat zij vindt,",
         "zo straalt ook de band die ons al zo lang verbindt.",
       ],
       [
-        "Je kunt hem niet vasthouden, alleen naast hem staan,",
-        "hem zien openvouwen en hem laten gaan.",
+        "Je kunt haar niet vasthouden, alleen naast haar staan,",
+        "haar zien openvouwen en haar laten gaan.",
         "Zo zijn wij ook samen: ik laat je vrij",
         "en toch vlieg je altijd het dichtst aan mijn zij.",
       ],
