@@ -54,7 +54,7 @@ window.MUSEUM = {
     regels: [
       ["Toegang voor", "Saida (en niemand anders)"],
       ["Geldig tot", "altijd, altijd"],
-      ["Prijs", "15 jaar vriendschap, al betaald"],
+      ["Prijs", "16 jaar vriendschap, al betaald"],
     ],
     strook: "Toegang 1 beste vriendin",
     knop: "Scheur je kaartje af",
@@ -67,7 +67,7 @@ window.MUSEUM = {
       foto: "images/entree/topstuk.webp",
       titel: "Saida & Zaynab",
       jaar: "Het topstuk van de collectie",
-      regel: "Materiaal: 15 jaar vriendschap, 1 bos krullen (Saida), oneindig veel make-up",
+      regel: "Materiaal: 16 jaar vriendschap, 1 bos krullen (Saida), oneindig veel make-up",
       alt: "Saida en Zaynab leunen tegen elkaar op een terras, in een rode en een groene jurk",
       vorm: "staand",
     },
@@ -119,7 +119,7 @@ window.MUSEUM = {
   // Voeg een mijlpaal toe door een blok { ... } te kopiëren. De volgorde hier is de volgorde op de site.
   // fotos mag leeg blijven: fotos: []
   tijdlijn: {
-    titel: "Vijftien jaar in vogelvlucht",
+    titel: "Zestien jaar in vogelvlucht",
     kort: "De tijdlijn",
     tekst: "Nou ja, in vlindervlucht.",
     items: [
